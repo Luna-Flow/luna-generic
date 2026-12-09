@@ -60,13 +60,13 @@ test "fixed-width integer conversion has an exact homomorphism premise" {
     BigInt::from_int(0),
     BigInt::from_int(1),
     BigInt::from_int(16777217),
-    BigInt::from_string("4294967296"),
-    BigInt::from_string("-4294967297"),
+    @string.parse_bigint("4294967296"),
+    @string.parse_bigint("-4294967297"),
   ]
   assert_true(
     hom.check(@lf_alg.Algebra::semiring(), @lf_alg.Algebra::semiring(), samples),
   )
-  assert_eq(hom.apply(BigInt::from_string("4294967297")), 1)
+  assert_eq(hom.apply(@string.parse_bigint("4294967297")), 1)
 }
 
 ///|

@@ -6,4 +6,5 @@ import {
   "moonbitlang/core/test",
   "moonbitlang/core/double",
   "moonbitlang/core/float",
+  "moonbitlang/core/string",
 } for "test"
