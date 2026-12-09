@@ -205,7 +205,7 @@ test {
 
 ///|
 test {
-  let x = BigInt::from_string("3")
+  let x = @string.parse_bigint("3")
   let z0 : BigInt = integral_hom_from_bigint(x)
   let z1 : Float = integral_hom_from_bigint(x)
   let z2 : Double = integral_hom_from_bigint(x)
@@ -223,9 +223,9 @@ test {
   assert_eq(integral_normalize(x), x)
   assert_eq(z1, (3.0 : Float))
   assert_eq(z2, (3.0 : Double))
-  assert_eq(@luna-generic.NumOps::abs(BigInt::from_string("-3")), x)
+  assert_eq(@luna-generic.NumOps::abs(@string.parse_bigint("-3")), x)
   assert_eq(
-    @luna-generic.NumOps::signum(BigInt::from_string("-3")),
+    @luna-generic.NumOps::signum(@string.parse_bigint("-3")),
     BigInt::from_int(-1),
   )
   assert_eq(

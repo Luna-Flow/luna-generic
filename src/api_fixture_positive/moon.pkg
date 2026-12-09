@@ -1,3 +1,4 @@
 import {
+  "moonbitlang/core/string",
   "Luna-Flow/luna-generic" @lf_alg,
 }
